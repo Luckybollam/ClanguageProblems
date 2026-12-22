@@ -7,7 +7,7 @@
 | Project | Where | What it shows |
 |---|---|---|
 | **Custom `malloc` and `free`** | [`myMandF.c`](myMandF.c) | A memory allocator that manages a free list of blocks: pointers, structs and low-level memory |
-| **RPN calculator** | [`chapter4/`](chapter4) | Reverse Polish notation calculator with a stack, built from separate source files |
+| **RPN calculator** | [`chapter4/`](chapter4) | Reverse Polish notation calculator with a stack, supporting `+ - * / % ^` and stack commands (print top, duplicate, swap, clear) |
 | **Binary-tree word counter** | [`chapter6/`](chapter6) | Counts word frequencies by inserting words into a self-referential binary tree |
 
 <!-- TODO: link straight to the .c file for the RPN calculator and word counter -->
